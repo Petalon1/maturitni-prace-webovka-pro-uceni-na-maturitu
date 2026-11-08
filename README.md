@@ -1,22 +1,16 @@
-# Název projektu
+# Webová dinamická aplikace Maturitní projekt
 
-> Jednovětý popis: co aplikace dělá a pro koho je.
+Webovka s cilem naucit uzivatele na maturitu SŠ pro technicke obory
 
-Maturitní projekt z programování | Jméno Příjmení | Škola | Rok
+Maturitní projekt z programování | Petr Lorenz | Purkynka | 2026/27
 
 ## Ukázka
 
 ![Screenshot](docs/img/screenshot.png)
 
-## Funkce
-
-- Funkce 1
-- Funkce 2
-- Funkce 3
-
 ## Použité technologie
 
-- Jazyk: ...
+- Jazyk: Html, css, typescript, php, mysql.
 - Knihovny / frameworky: ...
 - Databáze: ...
 
@@ -51,16 +45,7 @@ data/       ukázková data a konfigurace
 scripts/    pomocné skripty
 ```
 
-## Testy
-
-```bash
-# např. pytest
-```
 
 ## Autor
 
-Jméno Příjmení, kontakt
-
-## Licence
-
-MIT, viz [LICENSE](LICENSE).
+Petr Lorenz
