@@ -1,0 +1,95 @@
+:root {
+  color-scheme: dark;
+  font-family: Arial;
+  color: #edf4ef;
+  background: #101713;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:  #161b30;
+}
+
+.login-card {
+  width: min(100%, 420px);
+  padding: 42px;
+  border: 1px solid #293037;
+  border-radius: 20px;
+  background: #191e22;
+}
+
+.login-mark {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  margin-bottom: 30px;
+  border-radius: 13px;
+  background: #262f3d;
+  color: #8bb6d2;
+  font-size: 20px;
+  font-weight: 750;
+}
+
+h1 { margin: 0; font-size: 30px; letter-spacing: -.04em; }
+
+.login-form { display: grid; gap: 10px; }
+.login-form label { margin-top: 8px; font-size: 13px; font-weight: 650; }
+.login-form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #353c44;
+  border-radius: 9px;
+  outline: none;
+  background: #14161b;
+  color: #edf4ef;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color .18s, box-shadow .18s;
+}
+.login-form input::placeholder { color: #848b94; }
+.login-form input:focus { border-color: #708bbd; box-shadow: 0 0 0 3px rgb(112 189 137 / 17%); }
+
+.login-form button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 49px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 9px;
+  background: #6c8cf3;
+  color: white;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background .18s, transform .18s;
+}
+.login-form button:hover { background: #3c4ef0; }
+.login-form button:active { transform: translateY(1px); }
+.login-form button:focus-visible { outline: 3px solid #4b6ddb; outline-offset: 3px; }
+
+.login-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  font-size: 13px;
+}
+.login-links a { color: #8ba8d2; }
+.login-links a:hover { color: #edf4ef; text-decoration: underline; }
+.login-links a:focus-visible { border-radius: 3px; outline: 2px solid #8ba8d2; outline-offset: 3px; }
+
+@media (max-width: 480px) {
+  .login-card { padding: 32px 24px; }
+}
