@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <title>Hlavní menu | Maturita učení</title>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="main_menu.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Hlavní navigace">
+      <a class="brand" href="#prehled" aria-label="Maturita, hlavní stránka">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">Maturita</span>
+      </a>
+
+      <nav class="sidebar-nav" aria-label="Studijní navigace">
+        <button class="nav-link is-active" type="button" data-tab="prehled" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span class="nav-label">Přehled</span></button>
+        <button class="nav-link" type="button" data-tab="predmety"><span class="nav-icon" aria-hidden="true">▤</span><span class="nav-label">Předměty</span></button>
+        <button class="nav-link" type="button" data-tab="testy"><span class="nav-icon" aria-hidden="true">✓</span><span class="nav-label">Testy</span></button>
+        <button class="nav-link" type="button" data-tab="statistiky"><span class="nav-icon" aria-hidden="true">◷</span><span class="nav-label">Statistiky</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="user-avatar" aria-hidden="true">H</span>
+        <span class="user-details">
+          <strong>Host</strong>
+          <span>Studijní účet</span>
+        </span>
+      </div>
+    </aside>
+    <main class="main-content" id="main-content" aria-live="polite">
+      <h1 id="page-title">Přehled</h1>
+    </main>
+  </div>
+  <script src="main_menu.js"></script>
+</body>
+</html>

@@ -1,17 +1,8 @@
-body {
-  min-width: 320px;
-  min-height: 100vh;
-  margin: 0;
-  color: var(--color-text);
-  background: var(--color-background);
-}
-
 .login-page {
-  min-height: 100vh;
   display: grid;
+  min-height: 100vh;
   place-items: center;
   padding: 24px;
-  background: var(--color-background);
 }
 
 .login-card {
@@ -22,23 +13,26 @@ body {
   background: var(--color-surface);
 }
 
-.login-mark {
-  display: grid;
-  width: 44px;
-  height: 44px;
-  place-items: center;
-  margin-bottom: 30px;
-  border-radius: 13px;
-  background: var(--color-main-soft);
-  color: var(--color-main);
-  font-size: 20px;
-  font-weight: 750;
+.login-card h1 {
+  margin: 0;
+  font-size: 30px;
 }
 
-h1 { margin: 0; font-size: 30px; letter-spacing: -.04em; }
+.intro {
+  color: var(--color-muted);
+}
 
-.login-form { display: grid; gap: 10px; }
-.login-form label { margin-top: 8px; font-size: 13px; font-weight: 650; }
+.login-form {
+  display: grid;
+  gap: 10px;
+}
+
+.login-form label {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
 .login-form input {
   width: 100%;
   height: 48px;
@@ -49,31 +43,28 @@ h1 { margin: 0; font-size: 30px; letter-spacing: -.04em; }
   background: var(--color-input);
   color: var(--color-text);
   font: inherit;
-  font-size: 14px;
-  transition: border-color .18s, box-shadow .18s;
 }
-.login-form input::placeholder { color: var(--color-muted); }
-.login-form input:focus { border-color: var(--color-main); box-shadow: 0 0 0 3px var(--color-main-soft); }
+
+.login-form input:focus {
+  border-color: var(--color-main);
+}
 
 .login-form button {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   height: 49px;
+  margin-top: 8px;
   padding: 0 16px;
   border: 0;
   border-radius: 9px;
   background: var(--color-main);
   color: white;
   font: inherit;
-  font-size: 14px;
   font-weight: 650;
   cursor: pointer;
-  transition: background .18s, transform .18s;
 }
-.login-form button:hover { background: var(--color-main-hover); }
-.login-form button:active { transform: translateY(1px); }
-.login-form button:focus-visible { outline: 3px solid var(--color-main); outline-offset: 3px; }
+
+.login-form button:hover {
+  background: var(--color-main-hover);
+}
 
 .login-links {
   display: flex;
@@ -82,10 +73,13 @@ h1 { margin: 0; font-size: 30px; letter-spacing: -.04em; }
   margin-top: 22px;
   font-size: 13px;
 }
-.login-links a { color: var(--color-secondary); }
-.login-links a:hover { color: var(--color-text); text-decoration: underline; }
-.login-links a:focus-visible { border-radius: 3px; outline: 2px solid var(--color-secondary); outline-offset: 3px; }
+
+.login-links a {
+  color: var(--color-secondary);
+}
 
 @media (max-width: 480px) {
-  .login-card { padding: 32px 24px; }
+  .login-card {
+    padding: 32px 24px;
+  }
 }

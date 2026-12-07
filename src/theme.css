@@ -11,7 +11,6 @@
 
   --color-background: #10151e;
   --color-surface: #191e27;
-  --color-surface-raised: #202733;
   --color-input: #141922;
   --color-border: #303a49;
   --color-text: #edf2fb;
@@ -20,4 +19,12 @@
 
 * {
   box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--color-text);
+  background: var(--color-background);
 }
