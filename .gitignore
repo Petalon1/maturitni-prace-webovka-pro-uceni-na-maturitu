@@ -1,33 +1,6 @@
-# Tajné údaje
 .env
 *.key
 secrets.*
 
-# Python
-__pycache__/
-*.pyc
-venv/
-.venv/
-
-# Node
-node_modules/
-dist/
-
-# Java / C#
-target/
-bin/
-obj/
-*.class
-
-# IDE
 .idea/
 .vscode/
-*.swp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logy a databáze (lokální)
-*.log
-*.sqlite3

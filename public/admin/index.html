@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <title>Administrace | Maturita</title>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/main-menu.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../main-menu/index.html" aria-label="Maturita, hlavní stránka"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-name">Maturita</span></a>
+    <nav class="topbar-nav" aria-label="Studijní navigace">
+      <a class="nav-link" href="../main-menu/index.html#prehled"><span class="nav-icon" aria-hidden="true">⌂</span><span class="nav-label">Přehled</span></a>
+      <a class="nav-link" href="../main-menu/index.html#predmety"><span class="nav-icon" aria-hidden="true">▤</span><span class="nav-label">Předměty</span></a>
+      <a class="nav-link" href="../main-menu/index.html#testy"><span class="nav-icon" aria-hidden="true">✓</span><span class="nav-label">Testy</span></a>
+      <a class="nav-link" href="../main-menu/index.html#statistiky"><span class="nav-icon" aria-hidden="true">◷</span><span class="nav-label">Statistiky</span></a>
+      <a class="nav-link is-active" href="#otazky" aria-current="page"><span class="nav-icon" aria-hidden="true">＋</span><span class="nav-label">Správa</span></a>
+    </nav>
+  </header>
+  <main class="admin-main">
+    <header class="page-heading"><div><p class="eyebrow">SPRÁVA APLIKACE</p><h1>Administrace</h1><p class="muted">Správa otázek.</p></div><span class="admin-pill">Admin panel</span></header>
+    <section class="panel" id="otazky">
+      <div class="section-heading"><div><h2>Správa otázek</h2><p class="muted">Vytvoř novou otázku a nastav její typ, zadání i správnou odpověď.</p></div><button class="primary-button" id="new-question" type="button">＋ Nová otázka</button></div>
+      <div class="question-layout">
+        <div class="question-list"><div class="list-heading"><h3>Vytvořené otázky</h3><span id="list-count">0</span></div><div id="question-items" class="question-items"><div class="empty-state">Zatím zde nejsou žádné otázky.</div></div></div>
+        <form id="question-form" class="editor"><div class="editor-heading"><h3 id="form-title">Nová otázka</h3></div>
+          <label for="question-topic">Téma</label><input id="question-topic" name="tema" placeholder="Např. Počítačové sítě" required>
+          <label for="question-type">Typ otázky</label><select id="question-type" name="typ"><option value="vyber">Výběr z možností</option><option value="text">Krátká textová odpověď</option><option value="pravda_nepravda">Pravda / nepravda</option></select>
+          <label for="question-text">Znění otázky</label><textarea id="question-text" name="text" rows="3" placeholder="Napiš zadání otázky…" required></textarea><div id="answer-fields"></div>
+          <label for="question-explanation">Vysvětlení správné odpovědi <span class="optional">(nepovinné)</span></label><textarea id="question-explanation" name="vysvetleni" rows="2" placeholder="Proč je tato odpověď správná?"></textarea>
+          <div class="form-actions"><button type="reset" class="secondary-button" id="cancel-edit">Vymazat</button><button type="submit" class="primary-button">Uložit otázku</button></div>
+
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,51 +1,33 @@
-# Webová dinamická aplikace Maturitní projekt
+# Maturita učení
 
-Webovka s cilem naucit uzivatele na maturitu SŠ pro technicke obory
+Školní webový projekt pro přípravu na maturitu z IT. Aktuální verze je statický prototyp vytvořený v HTML, CSS a JavaScriptu.
 
-Maturitní projekt z programování | Petr Lorenz | Purkynka | 2026/27
+Autor: Petr Lorenz · školní rok 2026/27
 
-## Ukázka
+## Co aplikace obsahuje
 
-![Screenshot](docs/img/screenshot.png)
+- Přihlašovací obrazovku. Přihlášení je pouze ukázkové; účet ani heslo se neověřují.
+- Hlavní menu s položkami Přehled, Předměty, Testy a Statistiky. Výběr mění nadpis stránky; obsah těchto sekcí zatím není implementovaný.
+- Administraci pro vytvoření a úpravu otázek. Otázky zůstávají pouze v paměti stránky a po obnovení se smažou.
+- Návrhové soubory databázového schématu v `docs/img/`. Webová aplikace je zatím nepoužívá.
 
-## Použité technologie
+## Spuštění
 
-- Jazyk: Html, css, typescript, php, mysql.
-- Knihovny / frameworky: ...
-- Databáze: ...
+Otevři `public/login/login.html` přímo v prohlížeči nebo spusť složku projektu přes rozšíření Live Server ve Visual Studio Code. Projekt nemá build krok ani externí závislosti.
 
-## Instalace a spuštění
+## Struktura
 
-1. Naklonuj repozitář:
-   ```bash
-   git clone https://github.com/uzivatel/nazev-projektu.git
-   cd nazev-projektu
-   ```
-2. Nainstaluj závislosti:
-   ```bash
-   # např. pip install -r requirements.txt
-   ```
-3. Zkopíruj `.env.example` na `.env` a vyplň hodnoty.
-4. Spusť aplikaci:
-   ```bash
-   # např. python src/main.py
-   ```
-
-## Ovládání
-
-Stručný popis, jak aplikaci používat. Podrobnosti v [uživatelské příručce](docs/uzivatelska-prirucka.md).
-
-## Struktura projektu
-
-```
-src/        zdrojový kód
-tests/      automatické testy
-docs/       dokumentace
-data/       ukázková data a konfigurace
-scripts/    pomocné skripty
+```text
+public/
+  admin/index.html          Správa otázek
+  login/login.html          Ukázková přihlašovací obrazovka
+  main-menu/index.html      Hlavní menu
+  assets/css/               Styly stránek
+  assets/js/                Chování navigace, přihlášení a správy otázek
+docs/
+  img/                      Návrhové soubory databázového schématu
+  programatorska-dokumentace.md
+  uzivatelska-prirucka.md
 ```
 
-
-## Autor
-
-Petr Lorenz
+Podrobnosti jsou v [programátorské dokumentaci](docs/programatorska-dokumentace.md) a [uživatelské příručce](docs/uzivatelska-prirucka.md).
